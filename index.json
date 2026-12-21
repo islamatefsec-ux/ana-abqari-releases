@@ -275,18 +275,38 @@
       "lessons": [
        {
         "id": "p5-science-u1-l1",
-        "title": "العظام والعضلات",
+        "title": "الدرس ١-١: العظام والعضلات",
         "page": 6
+       },
+       {
+        "id": "p5-science-book-1-2",
+        "title": "الدرس ١-٢: تركيب العظام",
+        "page": 8
+       },
+       {
+        "id": "p5-science-book-1-3",
+        "title": "الدرس ١-٣: الهيكل العظمي الكامل للجسم",
+        "page": 12
+       },
+       {
+        "id": "p5-science-book-1-4",
+        "title": "الدرس ١-٤: أجسام الحيوانات",
+        "page": 14
        }
       ]
      },
      {
-      "title": "الفصل الثاني: التغيرات في الفصول",
+      "title": "الفصل الثاني: التغيّرات في الفصول",
       "lessons": [
        {
         "id": "p5-science-u2-l1",
-        "title": "التغيرات في الفصول",
+        "title": "الدرس ٢-١: التغيّرات خلال السنة",
         "page": 20
+       },
+       {
+        "id": "p5-science-book-2-2",
+        "title": "الدرس ٢-٢: الحيوانات ودرجة الحرارة",
+        "page": 22
        }
       ]
      },
@@ -295,8 +315,28 @@
       "lessons": [
        {
         "id": "p5-science-u3-l1",
-        "title": "شروط الإنبات",
+        "title": "الدرس ٣-١: ما بداخل البذرة",
         "page": 28
+       },
+       {
+        "id": "p5-science-book-3-2",
+        "title": "الدرس ٣-٢: الماء والأملاح",
+        "page": 30
+       },
+       {
+        "id": "p5-science-book-3-3",
+        "title": "الدرس ٣-٣: الهواء والأملاح",
+        "page": 34
+       },
+       {
+        "id": "p5-science-book-3-4",
+        "title": "الدرس ٣-٤: درجة الحرارة والأملاح",
+        "page": 36
+       },
+       {
+        "id": "p5-science-book-3-5",
+        "title": "الدرس ٣-٥: ملخص الإنبات",
+        "page": 40
        }
       ]
      },
@@ -305,8 +345,13 @@
       "lessons": [
        {
         "id": "p5-science-u4-l1",
-        "title": "شروط النمو",
+        "title": "الدرس ٤-١: ضوء الشمس والنمو",
         "page": 44
+       },
+       {
+        "id": "p5-science-book-4-2",
+        "title": "الدرس ٤-٢: السماد والنمو",
+        "page": 46
        }
       ]
      },
@@ -315,8 +360,18 @@
       "lessons": [
        {
         "id": "p5-science-u5-l1",
-        "title": "من الزهرة إلى الثمرة",
+        "title": "الدرس ٥-١: تركيب زهرة نبات الفول",
         "page": 52
+       },
+       {
+        "id": "p5-science-book-5-2",
+        "title": "الدرس ٥-٢: كيف نستخدم المجهر",
+        "page": 55
+       },
+       {
+        "id": "p5-science-book-5-3",
+        "title": "الدرس ٥-٣: التلقيح وكيف تنمو الثمار",
+        "page": 60
        }
       ]
      },
@@ -325,8 +380,18 @@
       "lessons": [
        {
         "id": "p5-science-u6-l1",
-        "title": "نمو الإنسان والتكاثر",
+        "title": "الدرس ٦-١: مراحل نمو الإنسان",
         "page": 64
+       },
+       {
+        "id": "p5-science-book-6-2",
+        "title": "الدرس ٦-٢: أوجه التشابه بين الآباء والأبناء",
+        "page": 66
+       },
+       {
+        "id": "p5-science-book-6-3",
+        "title": "الدرس ٦-٣: شروط النمو الصحي",
+        "page": 68
        }
       ]
      },
@@ -335,18 +400,38 @@
       "lessons": [
        {
         "id": "p5-science-u7-l1",
-        "title": "نمو الحيوانات وتكاثرها",
+        "title": "الدرس ٧-١: حيوانات تلد صغارًا",
         "page": 72
+       },
+       {
+        "id": "p5-science-book-7-2",
+        "title": "الدرس ٧-٢: حيوانات تضع البيض",
+        "page": 74
+       },
+       {
+        "id": "p5-science-book-7-3",
+        "title": "الدرس ٧-٣: مقارنة الحيوانات والحفاظ على النوع",
+        "page": 76
        }
       ]
      },
      {
-      "title": "الفصل الثامن: تغيرات الطقس",
+      "title": "الفصل الثامن: تغيّرات الطقس",
       "lessons": [
        {
         "id": "p5-science-u8-l1",
-        "title": "تغيرات الطقس",
+        "title": "الدرس ٨-١: السحب والطقس",
         "page": 80
+       },
+       {
+        "id": "p5-science-book-8-2",
+        "title": "الدرس ٨-٢: حركة السحب",
+        "page": 82
+       },
+       {
+        "id": "p5-science-book-8-3",
+        "title": "الدرس ٨-٣: التنبؤ بالطقس",
+        "page": 86
        }
       ]
      },
@@ -355,8 +440,18 @@
       "lessons": [
        {
         "id": "p5-science-u9-l1",
-        "title": "دورة الماء",
+        "title": "الدرس ٩-١: تبخّر الماء",
         "page": 92
+       },
+       {
+        "id": "p5-science-book-9-2",
+        "title": "الدرس ٩-٢: بخار الماء في الهواء",
+        "page": 94
+       },
+       {
+        "id": "p5-science-book-9-3",
+        "title": "الدرس ٩-٣: إلى أين يذهب الماء؟",
+        "page": 98
        }
       ]
      }
@@ -677,6 +772,381 @@
         "id": "p5-arabic-u1-l13",
         "title": "المفعول به: المثنى وجمع المذكر السالم",
         "page": 0
+       }
+      ]
+     }
+    ]
+   },
+   "الدراسات الاجتماعية": {
+    "book": "الدراسات الاجتماعية: مصر حكاية وطن وحضارة — الصف الخامس الابتدائي — الفصل الدراسي الأول (طبعة وزارة التربية والتعليم 2026/2027)",
+    "units": [
+     {
+      "title": "الوحدة الأولى: مصر موقع متميز وطبيعة متنوعة",
+      "lessons": [
+       {
+        "id": "p5-social-u1-l1",
+        "title": "الدرس الأول: موقع مصر الفلكي",
+        "page": 8
+       },
+       {
+        "id": "p5-social-u1-l2",
+        "title": "الدرس الثاني: مظاهر سطح مصر",
+        "page": 14
+       },
+       {
+        "id": "p5-social-u1-l3",
+        "title": "الدرس الثالث: مناخ مصر",
+        "page": 22
+       },
+       {
+        "id": "p5-social-u1-l4",
+        "title": "الدرس الرابع: النباتات الطبيعية والحيوانات البرية",
+        "page": 30
+       }
+      ]
+     },
+     {
+      "title": "الوحدة الثانية: الحضارة المصرية القديمة",
+      "lessons": [
+       {
+        "id": "p5-social-book-2-1",
+        "title": "الدرس الأول: عوامل قيام الحضارة المصرية القديمة",
+        "page": 40
+       },
+       {
+        "id": "p5-social-book-2-2",
+        "title": "الدرس الثاني: حياة المصري القديم «عصور ما قبل التاريخ»",
+        "page": 46
+       },
+       {
+        "id": "p5-social-book-2-3",
+        "title": "الدرس الثالث: حياة المصري القديم «العصور التاريخية»",
+        "page": 52
+       },
+       {
+        "id": "p5-social-book-2-4",
+        "title": "الدرس الرابع: مصر في عصري البطالمة والرومان",
+        "page": 58
+       }
+      ]
+     },
+     {
+      "title": "الوحدة الثالثة: كنوز مصر",
+      "lessons": [
+       {
+        "id": "p5-social-book-3-1",
+        "title": "الدرس الأول: الثروة المعدنية ومصادر الطاقة",
+        "page": 68
+       },
+       {
+        "id": "p5-social-book-3-2",
+        "title": "الدرس الثاني: موارد المياه",
+        "page": 76
+       },
+       {
+        "id": "p5-social-book-3-3",
+        "title": "الدرس الثالث: المشروعات القومية (رؤية مصر للمستقبل)",
+        "page": 83
+       }
+      ]
+     }
+    ]
+   },
+   "التربية الدينية": {
+    "book": "التربية الدينية الإسلامية — الصف الخامس الابتدائي — الفصل الدراسي الأول (طبعة وزارة التربية والتعليم 2026/2027)",
+    "units": [
+     {
+      "title": "الوحدة الأولى: الإيمان والسلام",
+      "lessons": [
+       {
+        "id": "p5-islamic-book-1-1",
+        "title": "الإيمان بالكتب السماوية",
+        "page": 7
+       },
+       {
+        "id": "p5-islamic-book-1-2",
+        "title": "سورة الإنسان (تلاوة وحفظ وتفسير)",
+        "page": 11
+       },
+       {
+        "id": "p5-islamic-book-1-3",
+        "title": "أحكام النون الساكنة والتنوين",
+        "page": 16
+       },
+       {
+        "id": "p5-islamic-book-1-4",
+        "title": "رمضان شهر الصيام",
+        "page": 20
+       },
+       {
+        "id": "p5-islamic-book-1-5",
+        "title": "صلح الحديبية",
+        "page": 24
+       },
+       {
+        "id": "p5-islamic-book-1-6",
+        "title": "أبو ذر الغفاري",
+        "page": 28
+       },
+       {
+        "id": "p5-islamic-book-1-7",
+        "title": "حق الجار",
+        "page": 32
+       }
+      ]
+     },
+     {
+      "title": "الوحدة الثانية: طريق الإيمان",
+      "lessons": [
+       {
+        "id": "p5-islamic-book-2-1",
+        "title": "القرآن الكريم (آخر الكتب السماوية)",
+        "page": 39
+       },
+       {
+        "id": "p5-islamic-book-2-2",
+        "title": "سورة القيامة (تلاوة وحفظ وتفسير)",
+        "page": 43
+       },
+       {
+        "id": "p5-islamic-book-2-3",
+        "title": "مخارج الحروف",
+        "page": 48
+       },
+       {
+        "id": "p5-islamic-book-2-4",
+        "title": "معنى الصوم",
+        "page": 51
+       },
+       {
+        "id": "p5-islamic-book-2-5",
+        "title": "رسائل النبي ﷺ إلى الملوك",
+        "page": 55
+       },
+       {
+        "id": "p5-islamic-book-2-6",
+        "title": "زيد بن ثابت كاتب الوحي وجامع القرآن",
+        "page": 58
+       },
+       {
+        "id": "p5-islamic-book-2-7",
+        "title": "طلب العلم",
+        "page": 62
+       }
+      ]
+     },
+     {
+      "title": "الوحدة الثالثة: الدين والتواضع",
+      "lessons": [
+       {
+        "id": "p5-islamic-book-3-1",
+        "title": "نزول القرآن الكريم",
+        "page": 69
+       },
+       {
+        "id": "p5-islamic-book-3-2",
+        "title": "سورة المدثر (تلاوة وحفظ وتفسير)",
+        "page": 73
+       },
+       {
+        "id": "p5-islamic-book-3-3",
+        "title": "شروط الصوم وآدابه",
+        "page": 78
+       },
+       {
+        "id": "p5-islamic-book-3-4",
+        "title": "غزوة خيبر",
+        "page": 82
+       },
+       {
+        "id": "p5-islamic-book-3-5",
+        "title": "سعد بن أبي وقاص",
+        "page": 86
+       },
+       {
+        "id": "p5-islamic-book-3-6",
+        "title": "التواضع خلق المسلم",
+        "page": 89
+       }
+      ]
+     }
+    ]
+   },
+   "اللغة الإنجليزية": {
+    "book": "English — Primary 5 — Term 1 (Ministry of Education and Technical Education, 2026/2027)",
+    "units": [
+     {
+      "title": "Unit 1: Food, Nature, and Culture",
+      "lessons": [
+       {
+        "id": "p5-english-u1-l1",
+        "title": "Life Along The Nile",
+        "page": 8
+       },
+       {
+        "id": "p5-english-book-1-2",
+        "title": "Food in the Hot Desert",
+        "page": 11
+       },
+       {
+        "id": "p5-english-book-1-3",
+        "title": "Story Time: The Giving Tree",
+        "page": 13
+       },
+       {
+        "id": "p5-english-book-1-4",
+        "title": "Writing: Let's Make a Recipe!",
+        "page": 17
+       },
+       {
+        "id": "p5-english-book-1-5",
+        "title": "Think and Create: A Flyer",
+        "page": 20
+       }
+      ]
+     },
+     {
+      "title": "Unit 2: My Healthy Body",
+      "lessons": [
+       {
+        "id": "p5-english-u2-l1",
+        "title": "Sports for Better Health",
+        "page": 26
+       },
+       {
+        "id": "p5-english-book-2-2",
+        "title": "My Habits: Then and Now",
+        "page": 28
+       },
+       {
+        "id": "p5-english-book-2-3",
+        "title": "Heart and Blood",
+        "page": 31
+       },
+       {
+        "id": "p5-english-book-2-4",
+        "title": "Writing: Life Savers in Action",
+        "page": 34
+       },
+       {
+        "id": "p5-english-book-2-5",
+        "title": "Think and Create: A Poster",
+        "page": 38
+       }
+      ]
+     },
+     {
+      "title": "Unit 3: When Nature Changes",
+      "lessons": [
+       {
+        "id": "p5-english-u3-l1",
+        "title": "Weather Wonders and Warnings!",
+        "page": 42
+       },
+       {
+        "id": "p5-english-book-3-2",
+        "title": "Extreme Weather in Ancient Egypt",
+        "page": 45
+       },
+       {
+        "id": "p5-english-book-3-3",
+        "title": "Story Time: The Two Frogs",
+        "page": 48
+       },
+       {
+        "id": "p5-english-book-3-4",
+        "title": "Writing: Once Upon My Imagination",
+        "page": 52
+       },
+       {
+        "id": "p5-english-book-3-5",
+        "title": "Think and Create: A Collage",
+        "page": 54
+       }
+      ]
+     },
+     {
+      "title": "Unit 4: My Community",
+      "lessons": [
+       {
+        "id": "p5-english-u4-l1",
+        "title": "Places in Our Community",
+        "page": 62
+       },
+       {
+        "id": "p5-english-book-4-2",
+        "title": "Egyptian Villages",
+        "page": 65
+       },
+       {
+        "id": "p5-english-book-4-3",
+        "title": "Multiply It with Words!",
+        "page": 68
+       },
+       {
+        "id": "p5-english-book-4-4",
+        "title": "Writing: The New Administrative Capital",
+        "page": 70
+       },
+       {
+        "id": "p5-english-book-4-5",
+        "title": "Think and Create: Research",
+        "page": 73
+       }
+      ]
+     },
+     {
+      "title": "Unit 5: Our World, Our Resources",
+      "lessons": [
+       {
+        "id": "p5-english-u5-l1",
+        "title": "The Gifts of Nature",
+        "page": 78
+       },
+       {
+        "id": "p5-english-book-5-2",
+        "title": "Metals and Minerals in Our World",
+        "page": 81
+       },
+       {
+        "id": "p5-english-book-5-3",
+        "title": "Story Time: \"Just Watch!\"",
+        "page": 84
+       },
+       {
+        "id": "p5-english-book-5-4",
+        "title": "Writing: Who Am I?",
+        "page": 87
+       },
+       {
+        "id": "p5-english-book-5-5",
+        "title": "Think and Create: A Poster",
+        "page": 89
+       }
+      ]
+     },
+     {
+      "title": "Unit 6: The Talking Earth",
+      "lessons": [
+       {
+        "id": "p5-english-u6-l1",
+        "title": "Story Vocabulary & Definitions",
+        "page": 93
+       },
+       {
+        "id": "p5-english-book-6-2",
+        "title": "The Story of Billie Wind",
+        "page": 95
+       },
+       {
+        "id": "p5-english-book-6-3",
+        "title": "Characters",
+        "page": 100
+       },
+       {
+        "id": "p5-english-book-6-4",
+        "title": "Events",
+        "page": 102
        }
       ]
      }

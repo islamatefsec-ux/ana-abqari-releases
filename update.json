@@ -1,1 +1,6 @@
-{"versionCode": 25, "versionName": "1.0.0", "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b25.apk", "notes": "بناء 25 — نتيجة الاختبار على الشاشة وعلامة اتمام الدروس"}
+{
+  "versionCode": 26,
+  "versionName": "1.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b26.apk",
+  "notes": "تحديث الشكل والأزرار + خطة يومية + مراجعة الأسئلة الغلط + تقرير أسبوعي وتنبيه لو الطفل مفتحش التطبيق + النقاط والترتيب + قراءة الدرس بالصوت"
+}

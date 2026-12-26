@@ -1,6 +1,6 @@
 {
- "versionCode": 33,
+ "versionCode": 34,
  "versionName": "1.0.0",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b33.apk",
- "notes": "بناء 33 — شاشة الطفل بقت باسم «موادي» ونصوصها مناسبة للطفل بدل نصوص لوحة الأب."
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b34.apk",
+ "notes": "بناء 34 — تحسينات شاشة الطفل: شارة العدد مخفية عنه، ونص «مفيش بيانات لسه» لو لسه مفيش حساب، ورسالة أوضح بعد إضافة الطفل، وأرقام البناء بقت عربي في بانر التحديث."
 }

@@ -1,6 +1,6 @@
 {
- "versionCode": 30,
+ "versionCode": 31,
  "versionName": "1.0.0",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b30.apk",
- "notes": "بناء 30 — فصل الأدوار: أول فتح بيسأل «مين اللي بيستخدم الجهاز؟». ولي الأمر بيحدد رقم سري ٤ أرقام وكود استرجاع، والطالب بيختار اسمه ويشوف مواده ودرجاته هو بس من غير إضافة أو متابعة أو تعديل. وتصليحات: الأرقام والنسب بقت عربية، «٪»، صيغ الجمع الصح، وشرطات «—»."
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b31.apk",
+ "notes": "بناء 31 — مراجعة شاملة للنصوص: أرقام عربية في شاشات الصف والدرس والاختبار والتقرير وشاشة البداية، «صورة/صورتين/صور» و«درس/دروس» بصيغها الصح، شارة «مقفول» نص بدل الرمز، وشرطات «—»."
 }

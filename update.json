@@ -1,6 +1,6 @@
 {
- "versionCode": 29,
+ "versionCode": 30,
  "versionName": "1.0.0",
- "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b29.apk",
- "notes": "بناء 29 — تصليحات نصوص: «٧ دروس فيديو جاهزة» و«١٧ درس فيديو جاهز» بالقاعدة الصح (٣–١٠ جاهزة، غير كده جاهز)، كارت «عدد الدروس الجاهزة: 5» في سطر واحد، وشارة «مقفول» على الدروس المقفولة بدل كلمة غلط."
+ "apkUrl": "https://raw.githubusercontent.com/islamatefsec-ux/ana-abqari-releases/main/ana-abqari-b30.apk",
+ "notes": "بناء 30 — فصل الأدوار: أول فتح بيسأل «مين اللي بيستخدم الجهاز؟». ولي الأمر بيحدد رقم سري ٤ أرقام وكود استرجاع، والطالب بيختار اسمه ويشوف مواده ودرجاته هو بس من غير إضافة أو متابعة أو تعديل. وتصليحات: الأرقام والنسب بقت عربية، «٪»، صيغ الجمع الصح، وشرطات «—»."
 }
